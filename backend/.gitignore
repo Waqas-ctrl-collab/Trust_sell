@@ -1,0 +1,32 @@
+# ============================================================
+# TrustSell Backend — .gitignore
+# ============================================================
+
+# Environment secrets — NEVER commit
+.env
+*.env
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Uploaded user files (selfies, CNICs, documents)
+uploads/**
+!uploads/.gitkeep
+
+# Test artifacts
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# Logs
+*.log

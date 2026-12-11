@@ -1,0 +1,3 @@
+# This file keeps the uploads/ folder in git.
+# All actual uploaded files (selfies, CNICs, documents) are ignored via .gitignore.
+# Never commit real user files to this directory.
