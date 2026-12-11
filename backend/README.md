@@ -95,17 +95,10 @@ MONGODB_URL=mongodb://localhost:27017
 DATABASE_NAME=trust_sell
 ```
 
-When you create your MongoDB Atlas Database:
-1. Go to **Atlas Dashboard -> Database -> Connect**.
-2. Select **Drivers** (Python).
-3. Copy the Connection String. It looks like:
-   `mongodb+srv://<username>:<password>@cluster0.mongodb.net/?retryWrites=true&w=majority`
-4. Replace the default local URL in the `.env` file:
-   ```env
-   MONGODB_URL=mongodb+srv://your_username:your_password@cluster0.mongodb.net/?retryWrites=true&w=majority
-   DATABASE_NAME=trust_sell
-   ```
-
+When you use MongoDB Atlas:
+1. Copy the driver connection string from the Atlas dashboard.
+2. Put it only in your private `backend/.env` file as `MONGODB_URL`.
+3. Keep that URI out of README files, source code, screenshots, and Git commits. Git ignores `.env`.
 ### 4. Run Server
 Launch the backend server using `uvicorn`:
 ```powershell
